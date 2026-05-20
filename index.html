@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+<title>Por qué voto por Aida Quilcué · Su historia · Insumo 3 de 3</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --azul-deep:#082567;--azul:#0F52BA;--azul-pale:#B0C4DE;
+  --blanco:#F9F8FF;--oro:#d4a843;--oro-claro:#f0d68a;
+  --verde:#1D9E75;--rojo:#c8401d;--purp:#534AB7;
+  --bg:#060d1f;--card-bg:rgba(10,22,40,0.88);--muted:rgba(176,196,222,0.55);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--blanco);min-height:100vh;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;
+  background:radial-gradient(ellipse 60% 50% at 10% 15%,rgba(29,158,117,0.15) 0%,transparent 65%),
+    radial-gradient(ellipse 50% 60% at 90% 80%,rgba(212,168,67,0.09) 0%,transparent 65%),
+    radial-gradient(ellipse 40% 40% at 50% 50%,rgba(15,82,186,0.08) 0%,transparent 70%);
+  pointer-events:none;z-index:0}
+.app{position:relative;z-index:1;max-width:680px;margin:0 auto;padding:1.5rem 1rem 0}
+
+.header{display:flex;flex-direction:column;align-items:center;margin-bottom:1.5rem;animation:fadeDown .65s ease both}
+.marca{font-family:'Playfair Display',serif;font-size:12px;font-weight:700;letter-spacing:3.5px;text-transform:uppercase;color:var(--oro);margin-bottom:8px;opacity:.85}
+.logo-img{height:72px;width:auto;object-fit:contain;filter:drop-shadow(0 0 18px rgba(212,168,67,.25));margin-bottom:10px}
+.wa-pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:500;background:rgba(37,211,102,.10);border:1px solid rgba(37,211,102,.28);padding:4px 14px;border-radius:30px}
+.wa-pill a{color:#25D366;font-weight:700;text-decoration:none}
+.wa-pill a .wa-label{color:#fff;font-weight:500}
+
+.hero{text-align:center;margin-bottom:1.5rem;animation:fadeDown .65s ease .08s both}
+.hero-eyebrow{font-size:9px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--verde);margin-bottom:8px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(1.7rem,5vw,2.4rem);font-weight:900;line-height:1.1;margin-bottom:6px}
+.hero h1 em{font-style:italic;color:var(--oro)}
+.hero-sub{font-family:'Playfair Display',serif;font-style:italic;font-size:.9rem;color:var(--azul-pale);line-height:1.5}
+
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:1.4rem;animation:fadeUp .7s ease .12s both}
+.metric{background:rgba(10,22,40,0.7);border:1px solid rgba(176,196,222,0.1);border-radius:10px;padding:10px 6px;text-align:center}
+.metric .num{font-size:20px;font-weight:600;color:var(--oro)}
+.metric .lbl{font-size:9px;color:var(--muted);margin-top:2px;line-height:1.3}
+
+.narrativa{background:rgba(29,158,117,0.08);border:1px solid rgba(29,158,117,0.2);border-radius:14px;padding:16px 18px;margin-bottom:1.5rem;animation:fadeUp .7s ease .18s both}
+.narrativa p{font-family:'Playfair Display',serif;font-style:italic;font-size:13px;color:var(--azul-pale);line-height:1.7;text-align:center}
+
+.tabs-wrap{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:1rem;animation:fadeIn .8s ease .15s both}
+.tab-btn{font-size:11px;font-weight:500;padding:5px 11px;border-radius:20px;border:1px solid rgba(176,196,222,0.18);background:rgba(10,22,40,0.5);color:var(--muted);cursor:pointer;transition:all .15s;white-space:nowrap}
+.tab-btn.active{color:var(--blanco);border-color:rgba(29,158,117,0.5);background:rgba(29,158,117,0.12)}
+.tab-btn:hover:not(.active){border-color:rgba(176,196,222,0.35);color:var(--azul-pale)}
+
+.panel{display:none}
+.panel.visible{display:block;animation:fadeUp .4s ease both}
+
+.aud-header{border-radius:14px;padding:14px 16px;margin-bottom:1rem;border:1px solid}
+.aud-eyebrow{font-size:9px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;margin-bottom:5px}
+.aud-title{font-size:14px;font-weight:600;color:#1a1a2e;margin-bottom:6px;line-height:1.35}
+.aud-herida{font-size:12px;line-height:1.6;margin-bottom:8px;color:#2d2d3a}
+
+.hitos{display:flex;flex-direction:column;gap:8px;margin-bottom:1rem}
+.hito{background:var(--card-bg);border:1px solid rgba(176,196,222,0.1);border-radius:12px;overflow:hidden;backdrop-filter:blur(8px)}
+.hito-head{display:flex;align-items:flex-start;gap:10px;padding:11px 14px 8px}
+.hito-badge{width:28px;height:28px;min-width:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;margin-top:1px;flex-shrink:0}
+.hito-titulo{font-size:12.5px;font-weight:500;color:var(--blanco);line-height:1.35;margin-bottom:2px}
+.hito-anio{font-size:10px;color:var(--muted)}
+.hito-body{padding:0 14px 12px 52px}
+.hito-relato{font-size:11.5px;color:var(--muted);line-height:1.6;margin-bottom:8px}
+.hito-guion{font-size:12px;font-weight:500;line-height:1.6;padding:9px 12px;border-left:2.5px solid;border-radius:0 7px 7px 0;margin-bottom:8px}
+.hito-preg{font-size:11px;padding:7px 10px;border-radius:8px;border:1px solid;line-height:1.5}
+.hito-preg strong{font-size:9px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;display:block;margin-bottom:3px}
+.hito-preg span{font-weight:400}
+
+.instruccion{border-radius:10px;padding:12px 14px;border:1px solid}
+.inst-label{font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;margin-bottom:5px}
+.inst-body{font-size:12px;line-height:1.6}
+
+@keyframes fadeDown{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+</style>
+</head>
+<body>
+<div class="app">
+
+  <div class="header">
+    <div class="marca">El ArtEZano De La Política</div>
+    <img src="https://i.imgur.com/twSFmew.png" alt="ALPHAS Consulting" class="logo-img">
+    <div class="wa-pill">
+      📱 <a href="https://wa.me/573193864348">
+        <span class="wa-label">WhatsApp</span> 3193864348
+      </a>
+    </div>
+  </div>
+
+  <div class="hero">
+    <div class="hero-eyebrow">Insumo 3 de 3 · Historia de vida · Por qué voto por Aida</div>
+    <h1>Aida Quilcué Vivas<br><em>barro, resistencia y tejido</em></h1>
+    <p class="hero-sub">«Su historia no es de títulos: es de barro, resistencia y tejido comunitario.»</p>
+  </div>
+
+  <div class="metrics">
+    <div class="metric"><div class="num">15</div><div class="lbl">hitos de vida probados</div></div>
+    <div class="metric"><div class="num">30</div><div class="lbl">años de trayectoria</div></div>
+    <div class="metric"><div class="num">45K</div><div class="lbl">votos al Senado</div></div>
+    <div class="metric"><div class="num">1ª</div><div class="lbl">mujer Consejera Mayor CRIC</div></div>
+  </div>
+
+  <div class="narrativa">
+    <p>«Aida Quilcué no es una política que habla de los indígenas. Es una mujer Nasa que a los 10 años vio al Ejército violentar a su pueblo, que a los 21 sobrevivió una avalancha y se convirtió en maestra comunitaria, que fue la primera mujer en liderar el CRIC, que movilizó a 60.000 indígenas, que perdió a su esposo por denunciar al Estado ante la ONU, y que rechazó la protección del victimario. Voy a votar por ella porque su historia es de hechos, no de promesas.»</p>
+  </div>
+
+  <div class="tabs-wrap" id="tabs"></div>
+  <div id="panels"></div>
+  <div style="height:48px"></div>
+</div>
+
+<div style="position:fixed;bottom:0;left:0;right:0;text-align:center;padding:8px 24px;background:rgba(6,13,31,0.96);border-top:1px solid rgba(212,168,67,0.15);backdrop-filter:blur(10px);z-index:49;">
+  <p style="font-size:10px;color:rgba(176,196,222,0.45);letter-spacing:0.3px;line-height:1.5;">
+    © 2026 Esteban Zambrano · Licenciada bajo <strong style="color:rgba(176,196,222,0.65)">CC BY-ND 4.0</strong> · No se permite modificar ni eliminar este aviso ni el logotipo original.
+  </p>
+</div>
+
+<script>
+const AUD = [
+  {id:"victimas",label:"🕊️ Si eres víctima",
+   dark:"#993C1D",txt900:"#4A1B0C",txt800:"#712B13",bg:"#FAECE7",border:"#F0997B",guionBorder:"#D85A30",
+   titulo:"Personas víctimas del conflicto o la violencia estatal",
+   herida:"Han perdido tierra, familia o dignidad a manos del Estado o grupos armados. Desconfían de la política porque quienes los victimizaron siempre llegaron con discursos.",
+   hitos:[
+    {num:9,anio:"Dic 2008",titulo:"Su esposo Edwin Legarda fue asesinado por el Ejército",
+     relato:"Mientras Aida denunciaba la situación indígena ante la ONU en Suiza, soldados del Ejército dispararon contra el vehículo de su esposo en la vía Inzá-Totoró. Iba a recogerla.",
+     guion:"Aida no habla del Estado que mata desde afuera. El Estado mató al padre de su hija mientras ella lo denunciaba ante el mundo. Eso no es un discurso. Eso es una cicatriz que no pide permiso para hablar.",
+     pregunta:"¿Qué haría usted si el que más quiere fuera asesinado por el mismo Estado que usted denuncia?"},
+    {num:10,anio:"2008-2009",titulo:"Rechazó la escolta del Estado — la Guardia Indígena la protegió",
+     relato:"Tras el asesinato de Legarda, el Estado le ofreció protección. Aida la rechazó. Su esquema de seguridad fue asumido por la Guardia Indígena.",
+     guion:"Después de que el Estado mató a su esposo, le ofreció custodia. Aida dijo no. No pides protección al victimario. Eso es coherencia que pocos tienen el valor de sostener.",
+     pregunta:"¿Usted ha sentido que el Estado le ofrece una mano y con la otra le hace daño?"},
+    {num:11,anio:"2011",titulo:"Convirtió su dolor en el Decreto Ley 4633 — reparación a pueblos indígenas",
+     relato:"Contribuyó a construir la norma que reconoció al territorio como sujeto de derechos y definió la reparación colectiva para los pueblos indígenas.",
+     guion:"Tomó el dolor del asesinato de su esposo y lo convirtió en un decreto que repara a miles de comunidades. No se quedó en víctima — se convirtió en arquitecta del derecho que protege a otros.",
+     pregunta:"¿Usted cree que el dolor de una familia puede transformarse en protección para toda una comunidad?"},
+   ]},
+
+  {id:"jovenes",label:"🎓 Si eres joven",
+   dark:"#534AB7",txt900:"#26215C",txt800:"#3C3489",bg:"#EEEDFE",border:"#AFA9EC",guionBorder:"#7F77DD",
+   titulo:"Jóvenes entre 18 y 30 años — primera o segunda vez votando",
+   herida:"Sienten que la política es para viejos con poder. Buscan autenticidad. No toleran el discurso vacío. Responden a quien vivió lo que dice.",
+   hitos:[
+    {num:2,anio:"Desde los 10 años",titulo:"Vio al Ejército violentar a su pueblo — y decidió defender la vida",
+     relato:"Desde niña vio cómo el mismo Ejército violaba mujeres y asesinaba hombres de su comunidad. No aprendió sobre el conflicto en libros: lo vivió en su cuerpo y en su territorio.",
+     guion:"No leyó sobre la violencia en Colombia en un libro. La vio en su patio, en su resguardo, en su familia desde los 10 años. Por eso cuando habla, no recita — recuerda.",
+     pregunta:"¿Tú a qué edad sentiste por primera vez que algo en este país estaba profundamente mal?"},
+    {num:6,anio:"2003-2006",titulo:"Primera mujer en liderar el CRIC — rompió techo de cristal con raíces de barro",
+     relato:"Fue elegida Consejera Mayor del CRIC — la organización indígena más grande del país, fundada en 1971. Por primera vez en su historia, una mujer ocupó ese cargo.",
+     guion:"El CRIC tenía 32 años de existencia y nunca había sido liderado por una mujer. Aida llegó, no porque le abrieran espacio — porque lo construyó desde el territorio. Sin pedir permiso.",
+     pregunta:"¿Cuándo fue la última vez que viste a alguien romper una regla no escrita que nadie cuestionaba?"},
+    {num:15,anio:"2026",titulo:"Consultó a sus ancestros antes de decir que sí a la candidatura",
+     relato:"Iván Cepeda la llamó el 9 de marzo de 2026. Ella no respondió de inmediato. Primero consultó a sus autoridades ancestrales. Luego dijo que sí.",
+     guion:"Le ofrecieron la candidatura a la Vicepresidencia. Antes de responder, consultó a sus ancestros. En un mundo que todo lo decide en un tuit, ella tomó tiempo para consultar. Eso no es debilidad — es raíz.",
+     pregunta:"¿Tú a quién consultas antes de tomar las decisiones más importantes de tu vida?"},
+   ]},
+
+  {id:"rurales",label:"🌾 Si eres del campo",
+   dark:"#3B6D11",txt900:"#173404",txt800:"#27500A",bg:"#EAF3DE",border:"#97C459",guionBorder:"#639922",
+   titulo:"Campesinos, pequeños agricultores y comunidades rurales",
+   herida:"Han sido los más golpeados por el conflicto, el abandono estatal y la pérdida de tierra. No confían en quien llega desde la ciudad con promesas.",
+   hitos:[
+    {num:1,anio:"1973",titulo:"Nació en un resguardo Nasa — su compromiso comenzó con el nacimiento",
+     relato:"Nació en La Troja, vereda del Resguardo de Mosoco, Cauca. Como toda indígena Nasa, la siembra del ombligo la vinculó simbólicamente a la tierra desde el primer día de vida.",
+     guion:"Su compromiso con la tierra no comenzó cuando entró a la política. Comenzó cuando nació. En su cultura, al nacer siembran el ombligo en la tierra. Ella es literalmente parte de este suelo.",
+     pregunta:"¿En su vereda todavía existe ese vínculo con la tierra que los ancestros sembraron?"},
+    {num:4,anio:"1994",titulo:"Sobrevivió la avalancha de Tierradentro — y organizó la respuesta",
+     relato:"A los 21 años, un terremoto y avalancha dejaron cerca de 1.100 muertos en su región. La desatención estatal frente a la tragedia la motivó a organizarse. El dolor colectivo se convirtió en acción.",
+     guion:"El Estado no llegó. La avalancha mató a 1.100 personas en su región. Aida tenía 21 años y en lugar de esperar que alguien viniera a resolver, comenzó a tejer la respuesta desde abajo. Eso es lo que hacen los líderes reales del campo.",
+     pregunta:"¿Cuándo fue la última vez que el Estado llegó aquí cuando más lo necesitaban?"},
+    {num:12,anio:"2016",titulo:"Aportó al Capítulo Étnico del Acuerdo de Paz en La Habana",
+     relato:"Fue una de las voces indígenas que aportó en La Habana para que el Acuerdo de Paz incluyera garantías específicas para los pueblos étnicos y las comunidades rurales.",
+     guion:"No solo protestó contra la guerra — fue a La Habana a construir la paz. Y se aseguró de que el campo, los indígenas y los campesinos quedaran escritos en ese acuerdo. No como beneficiarios — como sujetos de derechos.",
+     pregunta:"¿Qué cambió en esta zona con el proceso de paz y qué sigue igual?"},
+   ]},
+
+  {id:"mujeres",label:"👩 Si eres mujer",
+   dark:"#993556",txt900:"#4B1528",txt800:"#72243E",bg:"#FBEAF0",border:"#ED93B1",guionBorder:"#D4537E",
+   titulo:"Mujeres — especialmente jefas de hogar, víctimas y lideresas comunitarias",
+   herida:"Han cargado con el peso de la familia, la comunidad y el conflicto mientras la política las ignora. Buscan coherencia de vida — alguien que haya pagado el precio de defender.",
+   hitos:[
+    {num:9,anio:"Dic 2008",titulo:"Perdió a su esposo mientras defendía a su pueblo ante la ONU",
+     relato:"Edwin Legarda fue asesinado por el Ejército cuando iba a recoger a Aida al aeropuerto. Ella estaba en Suiza denunciando la situación de los pueblos indígenas.",
+     guion:"Estaba en Suiza hablando ante la ONU para proteger a su pueblo. Su esposo iba a recogerla al aeropuerto. El Ejército lo mató en la vía. Aida regresó a un país que había asesinado al padre de su hija mientras ella lo defendía.",
+     pregunta:"¿Usted ha conocido a una mujer que siga de pie después de algo así?"},
+    {num:6,anio:"2003-2006",titulo:"Primera mujer Consejera Mayor del CRIC en 32 años de historia",
+     relato:"Fue elegida para liderar la organización indígena más grande del país. Por primera vez en 32 años de historia del CRIC, una mujer ocupó ese cargo.",
+     guion:"32 años de una organización y nunca había habido una mujer al frente. Aida no esperó a que le dieran el espacio — llegó construyendo desde el territorio. La primera no fue un favor: fue una conquista.",
+     pregunta:"¿Usted ha tenido que trabajar el doble que un hombre para que le reconocieran lo mismo?"},
+    {num:15,anio:"2026",titulo:"Candidata a la primera Vicepresidencia indígena de Colombia",
+     relato:"Busca ser la primera mujer indígena en ocupar la Vicepresidencia. No es una ficha electoral — es el resultado de 30 años de coherencia entre lo que vivió, lo que dijo y lo que hizo.",
+     guion:"Si ganan, por primera vez en la historia habrá una mujer indígena en la Vicepresidencia. No llegó por cuota — llegó porque tiene 30 años de trabajo en el territorio que ningún libro puede reemplazar.",
+     pregunta:"¿Qué significaría para usted ver a una mujer como Aida en la Vicepresidencia?"},
+   ]},
+
+  {id:"indigenas",label:"🌿 Si eres indígena",
+   dark:"#854F0B",txt900:"#412402",txt800:"#633806",bg:"#FAEEDA",border:"#EF9F27",guionBorder:"#BA7517",
+   titulo:"Comunidades indígenas y afrodescendientes — pueblos étnicos",
+   herida:"Han resistido durante siglos y sienten que el Estado siempre llega tarde o llega a quitarles lo que tienen. Buscan a alguien que hable su idioma — no el del Congreso.",
+   hitos:[
+    {num:6,anio:"2003-2006",titulo:"Primera mujer Consejera Mayor del CRIC — desde el territorio al poder",
+     relato:"Lideró el Consejo Regional Indígena del Cauca — la organización indígena más grande del país, fundada en 1971. Nunca antes una mujer había ocupado ese cargo.",
+     guion:"El CRIC no la eligió por candidatura externa. La eligió porque ella era del territorio, había caminado los caminos, había estado en las mingas. Llegar al poder sin perder la raíz — eso es lo más difícil y lo que ella hizo.",
+     pregunta:"¿Cuántos líderes de su comunidad han llegado al poder sin olvidarse de dónde vienen?"},
+    {num:8,anio:"2008",titulo:"Organizó la Minga Indígena — 60.000 personas en marcha",
+     relato:"Lideró la Minga Nacional de Resistencia Indígena y Popular que movilizó a 60.000 personas. No fue una marcha — fue una demostración de poder territorial organizado.",
+     guion:"60.000 personas en las carreteras del Cauca. Sin maquinaria política. Sin plata de campaña. Pura organización comunitaria. Eso no se improvisa — se construye durante décadas.",
+     pregunta:"¿Cuándo fue la última vez que su comunidad se unió para exigir algo juntos?"},
+    {num:15,anio:"2026",titulo:"Consultó a sus ancestros antes de aceptar — coherencia ritual y política",
+     relato:"Antes de decir que sí a la candidatura, consultó a sus autoridades ancestrales. Integró el proceso político occidental con la gobernanza indígena.",
+     guion:"Le ofrecieron la Vicepresidencia y antes de responder consultó a sus mayores. No lo hizo para la foto — es como ella toma todas sus decisiones importantes. El poder institucional y el saber ancestral no se contradicen en ella.",
+     pregunta:"¿Qué significa para su comunidad ver a una de las suyas llegar hasta aquí sin soltar sus raíces?"},
+   ]},
+
+  {id:"escepticos",label:"🤨 Si desconfías",
+   dark:"#5F5E5A",txt900:"#2C2C2A",txt800:"#444441",bg:"#F1EFE8",border:"#B4B2A9",guionBorder:"#888780",
+   titulo:"Personas escépticas de toda la política — todos son iguales",
+   herida:"Han sido defraudadas tantas veces que construyeron una coraza. Buscan contradicciones, no promesas. Necesitan hechos verificables, no adjetivos.",
+   hitos:[
+    {num:10,anio:"2008-2009",titulo:"Rechazó la escolta estatal — coherencia verificable en el momento más duro",
+     relato:"Tras el asesinato de su esposo por el Ejército, el Estado le ofreció protección. La rechazó. Se protegió con la Guardia Indígena.",
+     guion:"El Ejército mató a su esposo. El Estado le ofreció guardarle la vida. Ella dijo no. Eso no es un discurso de campaña — es un hecho verificable del 16 de diciembre de 2008 que cualquiera puede buscar.",
+     pregunta:"Si tuvieras que pedirle una sola prueba de coherencia a una candidata, ¿qué le pedirías?"},
+    {num:13,anio:"2021",titulo:"Premio Nacional a la Defensa de los DDHH — el Estado que la persiguió la premió",
+     relato:"Recibió el Premio Nacional a la Defensa de los Derechos Humanos en la categoría Defensa a toda una vida. Más de 30 años de trabajo reconocido.",
+     guion:"El DAS la acusó de tener nexos con las FARC en 2008. En 2021 el Estado colombiano le dio el Premio Nacional de Derechos Humanos por toda una vida de trabajo. Las acusaciones falsas no sobrevivieron a 30 años de coherencia.",
+     pregunta:"¿Usted sabe cuántos líderes han sobrevivido a las acusaciones falsas con la trayectoria intacta?"},
+    {num:11,anio:"2011",titulo:"Construyó el Decreto Ley 4633 — legislación verificable en el Diario Oficial",
+     relato:"Contribuyó a crear la norma que reconoció el territorio como sujeto de derechos y definió la reparación colectiva para pueblos indígenas.",
+     guion:"No es una candidata que promete leyes — es una senadora que ya las construyó. El Decreto Ley 4633 está en el Diario Oficial. Se puede buscar. Eso es lo que separa la promesa del hecho.",
+     pregunta:"¿Qué tiene que pasar para que usted cambie de opinión sobre una candidata?"},
+   ]},
+
+  {id:"clasemedia",label:"💼 Clase media",
+   dark:"#185FA5",txt900:"#042C53",txt800:"#0C447C",bg:"#E6F1FB",border:"#85B7EB",guionBorder:"#378ADD",
+   titulo:"Clase media urbana — profesionales, empleados, pequeños empresarios",
+   herida:"Valoran la institucionalidad, la gestión verificable y la moderación. Desconfían de los extremos. Necesitan ver que Aida puede gobernar, no solo protestar.",
+   hitos:[
+    {num:12,anio:"2016",titulo:"De la Minga en la calle a La Habana construyendo paz",
+     relato:"Fue una de las voces indígenas que aportó en La Habana para que el Acuerdo de Paz incluyera garantías para los pueblos étnicos. De la protesta a la construcción.",
+     guion:"Una cosa es marchar. Otra es sentarse a construir el acuerdo de paz que termina con 50 años de guerra. Aida hizo las dos. Eso requiere más madurez política que cualquier discurso de campaña.",
+     pregunta:"¿Usted prefiere a alguien que sepa señalar problemas, a alguien que sepa resolverlos, o a alguien que pueda hacer las dos?"},
+    {num:14,anio:"2022-2024",titulo:"45.000 votos y presidenta de la Comisión Legal de Paz y Posconflicto",
+     relato:"Elegida al Senado con 45.000 votos. En 2024 fue elegida presidenta de la Comisión Legal de Paz y Posconflicto — una de las comisiones más técnicas del Congreso.",
+     guion:"45.000 votos. Presidenta de la Comisión de Paz. No por cuota — por trabajo parlamentario reconocido por sus pares. Eso es gestión institucional verificable, no promesa de campaña.",
+     pregunta:"¿Usted ha revisado alguna vez cómo ha votado su senadora en los temas que le importan?"},
+    {num:11,anio:"2011",titulo:"Construyó el Decreto Ley 4633 — legislación técnica con impacto real",
+     relato:"Contribuyó a crear la norma que reconoció al territorio como sujeto de derechos y definió marcos jurídicos para la reparación colectiva de pueblos étnicos.",
+     guion:"No promete legislar — ya legisló. El Decreto Ley 4633 reconoció el territorio como sujeto de derechos. Eso es trabajo técnico de alto nivel, no retórica. Y está en el Diario Oficial para quien quiera verificarlo.",
+     pregunta:"¿Usted qué diferencia ve entre alguien que promete una ley y alguien que ya la construyó?"},
+   ]},
+
+  {id:"adultos",label:"👴 Adultos mayores",
+   dark:"#0F6E56",txt900:"#04342C",txt800:"#085041",bg:"#E1F5EE",border:"#5DCAA5",guionBorder:"#1D9E75",
+   titulo:"Adultos mayores — personas de 55 años en adelante",
+   herida:"Han vivido décadas de promesas rotas. Valoran la constancia, la fidelidad a los orígenes y el respeto por los mayores. No toleran la improvisación.",
+   hitos:[
+    {num:3,anio:"Década 1990",titulo:"Promotora de salud en los caminos de tierra — liderazgo desde el hacer",
+     relato:"Su liderazgo no comenzó en un escenario: comenzó en los caminos de tierra, llevando salud a las comunidades. Formada en el hacer, no en el decir.",
+     guion:"No empezó en un podio ni en una universidad. Empezó caminando trochas para llevar salud a comunidades que el Estado ignoraba. 30 años después sigue siendo la misma persona. Eso no se finge.",
+     pregunta:"¿Usted ha conocido a alguien que sea exactamente la misma persona en el poder que fuera de él?"},
+    {num:5,anio:"1994-1995",titulo:"Maestra comunitaria tras la avalancha — no esperó al Estado",
+     relato:"Tras el terremoto y avalancha de Tierradentro, su comunidad se reorganizó. Aida se convirtió en maestra comunitaria. No esperó que el Estado resolviera.",
+     guion:"A los 21 años, después de una avalancha que mató a 1.100 personas, no esperó al Estado. Se convirtió en maestra. Comenzó a reconstruir desde abajo. Eso es lo que hacen los líderes que nunca cambian de esencia.",
+     pregunta:"¿En cuántos años de vida política usted ha visto a alguien que actúe igual cuando nadie lo está mirando que cuando todos lo miran?"},
+    {num:15,anio:"2026",titulo:"Candidata a los 53 años — con 30 años de trayectoria probada",
+     relato:"Consultó a sus autoridades ancestrales antes de aceptar la candidatura a la Vicepresidencia. No es una ficha electoral — es el resultado de tres décadas de coherencia.",
+     guion:"53 años. 30 de trayectoria. El mismo Cauca, el mismo resguardo, el mismo compromiso. No llegó a la política ayer — lleva más tiempo construyendo comunidad que muchos candidatos de hoy.",
+     pregunta:"¿Usted qué diferencia ve entre alguien que tiene experiencia de treinta años y alguien que tiene un año repetido treinta veces?"},
+   ]},
+
+  {id:"indecisos",label:"🤔 Si aún dudas",
+   dark:"#A32D2D",txt900:"#501313",txt800:"#791F1F",bg:"#FCEBEB",border:"#F09595",guionBorder:"#E24B4A",
+   titulo:"Personas indecisas — que quieren votar bien pero no saben por quién",
+   herida:"No están contra la política — están perdidas en ella. Tienen buenas intenciones pero no tienen criterio claro. Son las más receptivas con la herramienta correcta.",
+   hitos:[
+    {num:10,anio:"2008-2009",titulo:"Su coherencia es verificable — rechazó al victimario como protector",
+     relato:"Tras el asesinato de su esposo por el Ejército, rechazó la escolta estatal. Se protegió con la Guardia Indígena. Un hecho con fecha, lugar y testigos.",
+     guion:"No tienes que creerle a ella. Tienes que buscar: 16 de diciembre de 2008, vía Inzá-Totoró, Edwin Legarda, Guardia Indígena. Todo tiene fecha y testigos. Eso es lo que separa una candidata real de un personaje de campaña.",
+     pregunta:"Si tuvieras que evaluar a una candidata esta semana, ¿por dónde empezarías a buscar información?"},
+    {num:14,anio:"2022-2024",titulo:"45.000 votos y presidenta de comisión — respaldo medible",
+     relato:"Elegida al Senado con 45.000 votos por la Circunscripción Especial Indígena. En 2024 fue elegida presidenta de la Comisión Legal de Paz y Posconflicto.",
+     guion:"45.000 personas en las urnas. Presidenta de comisión elegida por sus pares en el Senado. No es una encuesta — son resultados electorales e institucionales verificables. Eso es información útil para decidir.",
+     pregunta:"¿Tú qué necesitarías saber de una candidata para poder tomar tu propia decisión con confianza?"},
+    {num:12,anio:"2016",titulo:"De la protesta a la construcción — participó en los Acuerdos de Paz",
+     relato:"Aportó en La Habana para que el Acuerdo de Paz incluyera garantías para los pueblos étnicos. Demostró capacidad de construir, no solo de denunciar.",
+     guion:"Una cosa es criticar. Otra es ir a La Habana a construir el acuerdo que termina con 50 años de guerra. Ella hizo las dos. Eso no es fácil de encontrar — la mayoría hace solo una.",
+     pregunta:"¿Qué te faltaría saber para poder tomar tu propia decisión con confianza?"},
+   ]},
+];
+
+const tabs = document.getElementById('tabs');
+const panels = document.getElementById('panels');
+
+AUD.forEach((a,i)=>{
+  const btn = document.createElement('button');
+  btn.className='tab-btn'+(i===0?' active':'');
+  btn.textContent=a.label;
+  btn.onclick=()=>{
+    document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('.panel').forEach(p=>p.classList.remove('visible'));
+    btn.classList.add('active');
+    document.getElementById('p-'+a.id).classList.add('visible');
+    document.getElementById('p-'+a.id).scrollIntoView({behavior:'smooth',block:'nearest'});
+  };
+  tabs.appendChild(btn);
+
+  const panel = document.createElement('div');
+  panel.className='panel'+(i===0?' visible':'');
+  panel.id='p-'+a.id;
+
+  const hitosHTML = a.hitos.map(h=>`
+    <div class="hito">
+      <div class="hito-head">
+        <div class="hito-badge" style="background:${a.dark};color:#fff">${h.num}</div>
+        <div>
+          <div class="hito-titulo">${h.titulo}</div>
+          <div class="hito-anio">${h.anio}</div>
+        </div>
+      </div>
+      <div class="hito-body">
+        <div class="hito-relato">${h.relato}</div>
+        <div class="hito-guion" style="background:${a.bg};border-color:${a.guionBorder};color:${a.txt900}">«${h.guion}»</div>
+        <div class="hito-preg" style="background:${a.bg};border-color:${a.border}">
+          <strong style="color:${a.dark}">Una pregunta para reflexionar</strong>
+          <span style="color:${a.txt800}">${h.pregunta}</span>
+        </div>
+      </div>
+    </div>
+  `).join('');
+
+  panel.innerHTML=`
+    <div class="aud-header" style="background:${a.bg};border-color:${a.border}">
+      <div class="aud-eyebrow" style="color:${a.dark}">Por qué me importa</div>
+      <div class="aud-title">${a.titulo}</div>
+      <div class="aud-herida">${a.herida}</div>
+    </div>
+    <div class="hitos">${hitosHTML}</div>
+    <div class="instruccion" style="background:${a.bg};border-color:${a.border}">
+      <div class="inst-label" style="color:${a.dark}">¿Por qué comparto esto?</div>
+      <div class="inst-body" style="color:${a.txt800}">Cada hito que ves aquí tiene fecha, lugar y consecuencias verificables. No te pido que me creas a mí — te pido que lo busques. El Diario Oficial, la Corte Interamericana, los registros del Senado, la prensa. Todo está disponible. Y si lo encuentras tan contundente como yo, compártelo con alguien que lo necesite escuchar.</div>
+    </div>
+  `;
+  panels.appendChild(panel);
+});
+</script>
+</body>
+</html>
